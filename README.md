@@ -1,0 +1,2 @@
+# pahrypedia
+🚀 Deployed via Bot
